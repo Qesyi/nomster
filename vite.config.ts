@@ -8,7 +8,7 @@ export default defineConfig({
     react(),
     VitePWA({
       registerType: 'autoUpdate',
-      includeAssets: ['icons/*.png', 'icons/icon.svg'],
+      includeAssets: ['favicon.ico', 'icons/*.png', 'icons/icon.svg'],
       manifest: {
         name: 'Nomster',
         short_name: 'Nomster',
@@ -19,7 +19,9 @@ export default defineConfig({
         theme_color: '#fbfbfd',
         icons: [
           { src: 'icons/icon-192.png', sizes: '192x192', type: 'image/png' },
-          { src: 'icons/icon-512.png', sizes: '512x512', type: 'image/png', purpose: 'any maskable' },
+          { src: 'icons/icon-512.png', sizes: '512x512', type: 'image/png', purpose: 'any' },
+          // Same art with extra padding so round/squircle masks on Android never clip the horns.
+          { src: 'icons/icon-maskable-512.png', sizes: '512x512', type: 'image/png', purpose: 'maskable' },
         ],
       },
       workbox: {

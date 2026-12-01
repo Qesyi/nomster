@@ -80,6 +80,7 @@ export function Landing({ onStart }: { onStart: () => void }) {
 
       <main id="top">
         <section className="lp-hero lp-wrap">
+          <div className="reveal"><Logo className="logo lp-hero-logo" /></div>
           <p className="lp-eyebrow reveal">For two hungry people</p>
           <h1 className="lp-title reveal">Dinner,<br />decided.</h1>
           <p className="lp-lead reveal">

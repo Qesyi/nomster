@@ -167,7 +167,9 @@ a { color: var(--link); }
 .lp-nav { position: sticky; top: 0; z-index: 20; background: var(--glass); backdrop-filter: saturate(180%) blur(20px); -webkit-backdrop-filter: saturate(180%) blur(20px); border-bottom: 1px solid var(--hairline); }
 .lp-nav-inner { display: flex; align-items: center; justify-content: space-between; height: 52px; }
 .lp-brand { display: inline-flex; align-items: center; gap: 10px; color: var(--text); font-weight: 600; font-size: 17px; text-decoration: none; }
-.lp-logo { width: 26px; height: 26px; }
+.logo { display: block; object-fit: contain; }
+.lp-logo { width: 28px; height: 28px; }
+.lp-hero-logo { width: 104px; height: 104px; margin: 0 auto 10px; filter: drop-shadow(0 10px 18px rgba(30, 90, 160, 0.25)); }
 
 .lp-hero { text-align: center; padding-top: 72px; padding-bottom: 40px; }
 .lp-eyebrow { font-size: 19px; font-weight: 600; color: var(--muted); margin: 0 0 8px; }

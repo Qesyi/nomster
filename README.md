@@ -57,6 +57,8 @@ Key decisions:
 
 React 19, TypeScript, Vite, Framer Motion, Supabase (Postgres, Realtime, Auth, Edge Functions), Geoapify (OpenStreetMap data), Vitest + Testing Library, ESLint, GitHub Actions + Pages, `vite-plugin-pwa`.
 
+Branding: the mascot source art is in `design/`; the in-app logo, favicons and home-screen icons in `public/icons/` are cut from it.
+
 ## Try it locally (no accounts needed)
 
 ```bash
