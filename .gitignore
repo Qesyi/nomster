@@ -1,0 +1,8 @@
+*.local
+.env
+.env.local
+coverage
+dev-dist
+dist
+node_modules
+supabase/.temp
